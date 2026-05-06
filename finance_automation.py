@@ -1,7 +1,7 @@
 """
 ============================================================
   Finance Automation Suite
-  Author: [Your Name]
+  Author: Brady Middleton
   Description:
       Automates three core finance workflows commonly found
       in Sales Finance and FP&A environments:
